@@ -1,0 +1,138 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: android;
+    src: url("../fontes/idroid.otf") format("opentype");
+    
+* {
+    margin: 00px;
+    padding: 0px;
+}
+:root{
+    --fonte-android: "android, Cursiva"
+}
+
+}
+body{
+    background-color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-style: normal;
+}
+header {
+    min-height: 150px;
+    padding-top: 20px;
+    
+    background-image: linear-gradient(rgb(0, 192, 0), rgb(1, 97, 1));
+}
+header > h1 {
+    font-size: 30px;
+    color: white;
+    text-align: center;
+}
+header > p {
+    font-size: 15px;
+    color: white;
+    text-align: center;
+}
+nav {
+    min-height: 15px;
+    padding-left: 10px;
+    padding-top: 13px;
+    background-color: rgb(2, 101, 13);
+    color: rgb(12, 239, 12);
+}
+nav > a {
+    color: rgb(2, 80, 54);
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgb(4, 218, 47);
+    text-decoration: none;
+    transition-duration: 0.5s;
+}
+nav a:hover{
+    color: rgb(255, 255, 255);
+    
+}
+
+h2 {
+    padding-top: 10px;
+    color: rgb(1, 95, 1);
+}
+h3{
+    color: white;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    max-height: 20px;
+    font-family: var(--fonte-android);
+    background-image: linear-gradient(to right, green, transparent);
+}
+div.video{
+    position: relative;
+    padding-bottom: 40%;
+    height: 90px;
+}
+div.video > iframe{
+    position: absolute;
+    top: -3%;
+    left: 5%;
+    width: 90%;
+    height: 100%;
+
+}
+main{
+    min-width: 280px;
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    text-align: justify;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+main > p {
+    padding-bottom: 20px;
+}
+main img{
+    width: 100%;
+}
+main img.pequena{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+main a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+    
+}
+main a:hover{
+    color: red;
+}
+aside {
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+aside > p {
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+}
+aside > h3 {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: green;
+}
+aside > ul {
+    columns: 2;
+    text-decoration: none;
+}
+footer{
+    background-color: rgb(1, 97, 1);
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
